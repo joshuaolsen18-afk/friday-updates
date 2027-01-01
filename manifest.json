@@ -1,8 +1,1 @@
-{
-  "versionCode": 87,
-  "versionName": "2.91",
-  "apkUrl": "https://github.com/joshuaolsen18-afk/friday-updates/releases/download/friday-latest/friday-latest.apk",
-  "size": 21967323,
-  "sha256": "366c4998d42298d879f05dfdbb77c3a60dbfe6175078edfa41c500b7cabf307a",
-  "notes": "Friday v2.91. Installs over the previous version; data is kept. Android asks you to tap Install."
-}
+{"versionCode": 88, "versionName": "2.92", "apkUrl": "https://github.com/joshuaolsen18-afk/friday-updates/releases/download/friday-latest/friday-latest.apk", "size": 21971419, "sha256": "955287ccf96facc933f9c91a144ab44e89aaf4f752a09eb8ec44e094eba8290f", "notes": "Friday v2.92. Installs over the previous version; data is kept. Android asks you to tap Install."}
